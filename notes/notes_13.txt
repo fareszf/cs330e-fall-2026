@@ -1,0 +1,38 @@
+# RegExps.py
+# This script demonstrates how to use Python's 're' module for regular expressions.
+
+1. Splitting Strings with re.split():
+   - Examples show splitting based on:
+     * Literal substrings (e.g., "ab", "ba")
+     * Anchors (^ for start, $ for end)
+     * Special sequences:
+       - "." (any character)
+       - \d (digit), \D (non-digit)
+       - \w (alphanumeric), \W (non-alphanumeric)
+   - Multiline mode (re.M) allows ^ and $ to match at line breaks.
+
+2. Compiling Patterns:
+   - re.compile() creates reusable regex objects for efficiency.
+
+3. Searching with re.search():
+   - Demonstrates quantifiers:
+     * * (zero or more)
+     * + (one or more)
+     * ? (zero or one)
+   - Uses capturing groups to extract parts of the match.
+
+4. Substitution with re.sub():
+   - Replaces matched patterns with new text.
+   - Examples:
+     * Replace "b " with "xx"
+     * Replace "b." with "xx"
+     * Replace empty string "" with "z" (adds z between characters)
+
+5. Assertions:
+   - Validate expected outputs for each regex operation.
+
+# Key Concepts:
+# - Regex basics: anchors (^, $), quantifiers (*, +, ?), character classes (\d, \D, \w, \W)
+# - Functions: re.split(), re.search(), re.sub(), re.compile()
+# - Multiline matching with re.M
+# - Using assertions for testing correctness
